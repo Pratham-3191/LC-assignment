@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import ShortenForm from './components/ShortenForm';
 import AdminPanel from './components/AdminPanel';
 
